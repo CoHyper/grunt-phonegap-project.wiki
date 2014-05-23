@@ -1,3 +1,2 @@
-## Merge
-* Travis
- * add new task
+# Travis
+* add new task

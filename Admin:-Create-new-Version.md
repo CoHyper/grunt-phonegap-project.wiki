@@ -5,5 +5,6 @@
 
 ## package.json 
 * Update Version
-* 
-* test/options.json
+
+## test/options.json
+* Update Version

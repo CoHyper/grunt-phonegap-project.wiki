@@ -7,6 +7,7 @@
 
 ## package.json 
 * Update version
+* update tasks
 * Update description
 
 ## test/options.json
